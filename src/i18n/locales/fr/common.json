@@ -1601,7 +1601,7 @@
         },
         "address": {
           "title": "Votre adresse en Chine",
-          "text": "Profil → Adresses d’entrepôt. Une adresse pour le maritime, une pour l’aérien, avec votre identifiant client déjà rempli.",
+          "text": "Profil → Adresses de l’entrepôt en Chine. Une adresse pour le maritime, une pour l’aérien, avec votre identifiant client déjà rempli.",
           "do": "Sur la carte Fret maritime ou Fret aérien, touchez « Partager avec mon fournisseur »."
         },
         "sheet": {
@@ -1610,18 +1610,18 @@
           "do": "Votre fournisseur reporte la marque sur chaque carton : nous savons ainsi à qui il appartient dès son arrivée."
         },
         "home": {
-          "title": "L’accueil : tout en un coup d’œil",
-          "text": "Combien de colis sont en transit ou prêts au retrait, le montant à régler, ce qui demande votre attention et les dernières photos de vos colis.",
-          "do": "Touchez une carte pour aller au colis ou à l’envoi concerné. La barre du bas mène à Colis, Envois, Commandes (vos commandes regroupées par envoi), Points (vos récompenses) et Profil."
+          "title": "L’accueil : vos envois et ce qui reste à payer",
+          "text": "Chaque envoi en cours, avec la photo de vos cartons, son étape, sa date d’arrivée et ce qui reste à régler. En dessous, le total à régler.",
+          "do": "Touchez un envoi pour le suivre, ou « Comment payer » pour régler. La barre du bas mène à Colis, Envois et Profil."
         },
         "goods": {
           "title": "Mes marchandises",
-          "text": "L’onglet Colis liste toutes vos marchandises avec leur photo, leur volume, leur poids et leur statut : reçu, préparé, payé.",
-          "do": "Cherchez par numéro, description ou conteneur, ou filtrez par statut."
+          "text": "L’onglet Colis liste toutes vos marchandises avec leur photo, leur étape et ce qui reste à payer.",
+          "do": "Cherchez par code, description ou conteneur, ou filtrez : À régler, En Chine, En route, Prêts, Retirés."
         },
         "detail": {
           "title": "Le détail d’un colis",
-          "text": "Les photos prises à la réception dans notre entrepôt en Chine, le nombre de cartons, le CBM, le poids et l’emplacement dans l’entrepôt.",
+          "text": "Les photos prises à la réception dans notre entrepôt en Chine, le volume, le poids, le nombre de cartons et ce qui reste à payer.",
           "do": "Touchez une photo pour l’agrandir et vérifier vos cartons."
         },
         "warehouse3d": {
@@ -1636,8 +1636,8 @@
         },
         "shipments": {
           "title": "Mes expéditions",
-          "text": "L’onglet Envois regroupe vos conteneurs et vols : origine, destination, date de départ et arrivée estimée.",
-          "do": "Filtrez Maritime ou Aérien, touchez « Partager » pour envoyer le suivi à un proche."
+          "text": "L’onglet Envois regroupe vos conteneurs et vols : étape, date d’arrivée prévue et nombre de colis.",
+          "do": "Filtrez Maritime ou Aérien, puis touchez un envoi pour suivre son parcours."
         },
         "container": {
           "title": "Le suivi du conteneur",
@@ -1646,13 +1646,13 @@
         },
         "orders": {
           "title": "Mes commandes",
-          "text": "L’onglet Commandes regroupe vos colis par envoi : statut, avancement, nombre de colis, état du paiement et montant restant à régler.",
-          "do": "Touchez une commande pour voir son détail, ou glissez-la vers la gauche puis touchez « Partager » pour envoyer son suivi."
+          "text": "Dans Envois, l’onglet Commandes regroupe vos colis par envoi : étape, mode, nombre de colis et montant restant à régler.",
+          "do": "Touchez une commande pour voir son détail."
         },
         "points": {
           "title": "Vos points et récompenses",
-          "text": "L’onglet Points affiche votre solde de points et le catalogue des produits que vous pouvez obtenir en échange.",
-          "do": "Activez « Échangeable » pour ne voir que les produits à votre portée, puis touchez un produit pour lire ses conditions et confirmer l’échange."
+          "text": "Profil → Mes points (aussi sur l’accueil) affiche votre solde et le catalogue des produits que vous pouvez obtenir en échange.",
+          "do": "Touchez « À ma portée » pour ne voir que les produits que vous pouvez déjà obtenir, puis touchez un produit pour lire ses conditions et confirmer l’échange."
         },
         "notifications": {
           "title": "Les notifications",

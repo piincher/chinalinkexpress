@@ -1629,7 +1629,7 @@
         },
         "address": {
           "title": "Your address in China",
-          "text": "Profil → Adresses d’entrepôt. One address for sea freight, one for air freight, with your client ID already filled in.",
+          "text": "Profil → Adresses de l’entrepôt en Chine. One address for sea freight, one for air freight, with your client ID already filled in.",
           "do": "On the Fret maritime (sea) or Fret aérien (air) card, tap “Partager avec mon fournisseur” (share with my supplier)."
         },
         "sheet": {
@@ -1638,18 +1638,18 @@
           "do": "Your supplier copies the mark onto every carton, so we know whose it is the moment it arrives."
         },
         "home": {
-          "title": "Home: everything at a glance",
-          "text": "How many parcels are in transit or ready for pickup, the amount to pay, what needs your attention and the latest photos of your parcels.",
-          "do": "Tap a card to jump to that parcel or shipment. The bottom bar leads to Colis (parcels), Envois (shipments), Commandes (your orders, grouped by shipment), Points (your rewards) and Profil."
+          "title": "Home: your shipments and what is left to pay",
+          "text": "Each shipment in progress, with a photo of your cartons, its stage, its arrival date and what is left to pay. Below it, the total to pay.",
+          "do": "Tap a shipment to follow it, or “Comment payer” (how to pay) to settle it. The bottom bar leads to Colis (parcels), Envois (shipments) and Profil."
         },
         "goods": {
           "title": "My goods",
-          "text": "The Colis tab lists all your goods with their photo, volume, weight and status: received, prepared, paid.",
-          "do": "Search by number, description or container, or filter by status."
+          "text": "The Colis tab lists all your goods with their photo, their stage and what is left to pay.",
+          "do": "Search by code, description or container, or filter: À régler (to pay), En Chine (in China), En route, Prêts (ready), Retirés (collected)."
         },
         "detail": {
           "title": "Parcel detail",
-          "text": "Photos taken on arrival at our warehouse in China, carton count, CBM, weight and where it sits in the warehouse.",
+          "text": "Photos taken on arrival at our warehouse in China, volume, weight, carton count and what is left to pay.",
           "do": "Tap a photo to enlarge it and check your cartons."
         },
         "warehouse3d": {
@@ -1664,8 +1664,8 @@
         },
         "shipments": {
           "title": "My shipments",
-          "text": "The Envois tab groups your containers and flights: origin, destination, departure date and estimated arrival.",
-          "do": "Filter Maritime or Aérien, and tap “Partager” to send the tracking to someone."
+          "text": "The Envois tab groups your containers and flights: stage, expected arrival date and number of parcels.",
+          "do": "Filter Maritime or Aérien, then tap a shipment to follow its route."
         },
         "container": {
           "title": "Container tracking",
@@ -1674,13 +1674,13 @@
         },
         "orders": {
           "title": "My orders",
-          "text": "The Commandes tab groups your parcels by shipment: status, progress, number of parcels, payment status and the amount still to pay.",
-          "do": "Tap an order to see its details, or swipe it left and tap “Partager” to send its tracking."
+          "text": "In Envois, the Commandes tab groups your parcels by shipment: stage, mode, number of parcels and the amount still to pay.",
+          "do": "Tap an order to see its details."
         },
         "points": {
           "title": "Your points and rewards",
-          "text": "The Points tab shows your points balance and the catalogue of products you can get in exchange.",
-          "do": "Turn on “Échangeable” to see only the products within reach, then tap a product to read its conditions and confirm the exchange."
+          "text": "Profil → Mes points (also on the home screen) shows your points balance and the catalogue of products you can get in exchange.",
+          "do": "Tap “À ma portée” (within reach) to see only the products you can already get, then tap a product to read its conditions and confirm the exchange."
         },
         "notifications": {
           "title": "Notifications",
