@@ -1622,7 +1622,7 @@
         "detail": {
           "title": "Le détail d’un colis",
           "text": "Les photos prises à la réception dans notre entrepôt en Chine, le volume, le poids, le nombre de cartons et ce qui reste à payer.",
-          "do": "Touchez une photo pour l’agrandir et vérifier vos cartons."
+          "do": "Touchez la vue 3D pour voir où sont rangés vos cartons dans l’entrepôt."
         },
         "warehouse3d": {
           "title": "Vos cartons en 3D dans l’entrepôt",
@@ -1657,7 +1657,7 @@
         "notifications": {
           "title": "Les notifications",
           "text": "Une alerte à chaque étape : colis reçu en Chine, conteneur chargé, paiement confirmé, colis prêt au retrait.",
-          "do": "Activez les notifications à l’ouverture : vous n’avez plus besoin d’appeler pour savoir où en est votre colis."
+          "do": "Touchez « Non lues » pour ne voir que les nouvelles alertes, ou filtrez Envois ou Paiements."
         }
       }
     },
@@ -1668,7 +1668,7 @@
       },
       "steps": {
         "title": "Suivi étape par étape",
-        "text": "Reçu, chargé, en transit, arrivé, livré."
+        "text": "Chine, chargé, en route, Bamako, retrait."
       },
       "eta": {
         "title": "Arrivée estimée",

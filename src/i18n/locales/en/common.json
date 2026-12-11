@@ -1650,7 +1650,7 @@
         "detail": {
           "title": "Parcel detail",
           "text": "Photos taken on arrival at our warehouse in China, volume, weight, carton count and what is left to pay.",
-          "do": "Tap a photo to enlarge it and check your cartons."
+          "do": "Tap the 3D view to see where your cartons are stored in the warehouse."
         },
         "warehouse3d": {
           "title": "Your cartons in 3D in the warehouse",
@@ -1685,7 +1685,7 @@
         "notifications": {
           "title": "Notifications",
           "text": "An alert at every step: parcel received in China, container loaded, payment confirmed, parcel ready for pickup.",
-          "do": "Allow notifications when you first open the app: no more calling to ask where your parcel is."
+          "do": "Tap “Non lues” (unread) to see only new alerts, or filter Envois (shipments) or Paiements (payments)."
         }
       }
     },
@@ -1696,7 +1696,7 @@
       },
       "steps": {
         "title": "Step-by-step tracking",
-        "text": "Received, loaded, in transit, arrived, delivered."
+        "text": "China, loaded, on the way, Bamako, pickup."
       },
       "eta": {
         "title": "Estimated arrival",

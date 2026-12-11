@@ -22,15 +22,15 @@ const GUIDE_STEPS: GuideStep[] = [
   { key: 'address', src: 'adresse-envoi', h: 2957, hint: { x: 0.5372, y: 0.5011 } },
   { key: 'sheet', src: 'fiche', h: 905, paper: true },
   { key: 'home', src: 'accueil', hint: { x: 0.4743, y: 0.295 } },
-  { key: 'goods', src: 'marchandises', hint: { x: 0.5974, y: 0.3531 } },
-  { key: 'detail', src: 'detail', hint: { x: 0.5, y: 0.2476 } },
+  { key: 'goods', src: 'marchandises', hint: { x: 0.303, y: 0.171 } },
+  { key: 'detail', src: 'detail', hint: { x: 0.5, y: 0.853 } },
   { key: 'warehouse3d', src: 'entrepot-3d', hint: { x: 0.5, y: 0.45 } },
   { key: 'custody', src: 'chaine', h: 4267, hint: { x: 0.3391, y: 0.7715 } },
   { key: 'shipments', src: 'expeditions', hint: { x: 0.5, y: 0.5699 } },
   { key: 'container', src: 'carte', hint: { x: 0.755, y: 0.455 } },
   { key: 'orders', src: 'commandes', hint: { x: 0.3556, y: 0.3164 } },
   { key: 'points', src: 'points', h: 2250, hint: { x: 0.1658, y: 0.3654 } },
-  { key: 'notifications', src: 'notifications', hint: { x: 0.5, y: 0.17 } },
+  { key: 'notifications', src: 'notifications', hint: { x: 0.29, y: 0.108 } },
 ];
 
 const imgPath = (src: string) => `/media/app/guide/${src}.webp`;
