@@ -450,6 +450,7 @@ export function TermsContent({ locale = "fr" }: { locale?: string }) {
                            "CBM = length x width x height in meters",
                            "Minimum billable volume: 0.1 CBM (covers up to 20 kg)",
                            "Above 200 kg per m³, billed by weight: 200 kg = 1 CBM",
+                           "Billed CBM is rounded up to the next 0.05: 0.12 or 0.13 CBM is billed 0.15 CBM",
                            "Final cost depends on route, volume, product category, and destination handling",
                         ]}
                      />
@@ -459,10 +460,10 @@ export function TermsContent({ locale = "fr" }: { locale?: string }) {
                            "Furniture: L=1.2m x W=0.8m x H=1.0m, weight = 80kg",
                            "CBM = 1.2 x 0.8 x 1.0 = 0.96 CBM",
                            "Density = 80 / 0.96 = 83 kg/m3",
-                           "Billed CBM = 0.96 (volume is higher than 80 / 200 = 0.4)",
-                           "Example at the published rate: 0.96 CBM x 310,000 XOF = 297,600 XOF",
+                           "Billed CBM = 1.00 (0.96 rounded up to the next 0.05; volume is higher than 80 / 200 = 0.4)",
+                           "Example at the published rate: 1.00 CBM x 310,000 XOF = 310,000 XOF",
                         ]}
-                        result="Estimated sea freight: 297,600 XOF"
+                        result="Estimated sea freight: 310,000 XOF"
                      />
                   </SubSection>
 
@@ -1166,6 +1167,7 @@ export function TermsContent({ locale = "fr" }: { locale?: string }) {
                         "Volume minimum facturé : 0,1 CBM (couvre jusqu'à 20 kg)",
                         "Si densité {`> 200`} kg/m³ : facturé au poids, 200 kg = 1 CBM",
                         "CBM facturé = le plus élevé de : 0,1 CBM, le volume réel, Poids(kg) ÷ 200",
+                        "Le CBM facturé est arrondi au 0,05 supérieur : 0,12 ou 0,13 CBM est facturé 0,15 CBM",
                         "Le tarif au CBM en vigueur est celui publié sur la page Tarifs ; les exemples utilisent 310 000 FCFA",
                      ]}
                   />
@@ -1176,10 +1178,10 @@ export function TermsContent({ locale = "fr" }: { locale?: string }) {
                         "Meubles : L=1.2m × l=0.8m × H=1.0m, Poids = 80kg",
                         "CBM = 1.2 × 0.8 × 1.0 = 0.96 CBM",
                         "Densité = 80 ÷ 0.96 = 83 kg/m³ (< 200, pas d'ajustement)",
-                        "CBM final = 0.96 (pas d'arrondi)",
-                        "Tarif indicatif : 0.96 CBM × 310 000 FCFA = 297 600 FCFA",
+                        "CBM final = 1.00 (0.96 arrondi au 0,05 supérieur)",
+                        "Tarif indicatif : 1.00 CBM × 310 000 FCFA = 310 000 FCFA",
                      ]}
-                     result="Total fret maritime : 297 600 FCFA"
+                     result="Total fret maritime : 310 000 FCFA"
                   />
 
                   <CalculationExample
@@ -1310,7 +1312,7 @@ export function TermsContent({ locale = "fr" }: { locale?: string }) {
 
                <SubSection title="4.2 Volume Minimum : 0,1 CBM">
                   <p className="text-[var(--text-secondary)] mb-3">
-                     Vous payez le volume exact enregistré à notre entrepôt, sans arrondi, avec{" "}
+                     Vous payez le volume enregistré à notre entrepôt, arrondi au 0,05 CBM supérieur (0,12 ou 0,13 CBM est facturé 0,15 CBM), avec{" "}
                      <strong>un minimum facturé de 0,1 CBM</strong>, qui couvre un colis jusqu'à 20 kg.
                      Au-delà de 20 kg, le poids s'applique : chaque 200 kg compte pour 1 CBM.
                   </p>

@@ -43,7 +43,7 @@ const faqsFr = [
   },
   {
     question: 'Combien coûte un conteneur de la Chine vers le Mali ?',
-    answer: 'En groupage, le maritime est facturé au CBM selon nos tarifs publics (page Tarifs), avec un minimum de 0,1 CBM. Pour un conteneur complet, le prix dépend du volume, du poids et de la date de départ : demandez un devis sur WhatsApp.',
+    answer: 'En groupage, le maritime est facturé au CBM selon nos tarifs publics (page Tarifs), avec un minimum de 0,1 CBM : 1 CBM = 200 kg, et le volume est arrondi au 0,05 CBM supérieur (0,12 CBM est facturé 0,15 CBM). Pour un conteneur complet, le prix dépend du volume, du poids et de la date de départ : demandez un devis sur WhatsApp.',
   },
   {
     question: 'Comment acheter en Chine depuis le Mali ou l’Ouganda ?',
@@ -122,7 +122,7 @@ const faqsZh = [
   },
   {
     question: '从中国到马里的集装箱多少钱？',
-    answer: '拼箱海运按 CBM 计费，采用我们公开的价格（见价格页面），最低 0.1 CBM。整柜价格取决于体积、重量和发船日期：请通过 WhatsApp 询价。',
+    answer: '拼箱海运按 CBM 计费，采用我们公开的价格（见价格页面），最低 0.1 CBM：1 CBM = 200 kg，体积向上取整至 0.05 CBM（0.12 CBM 按 0.15 CBM 计费）。整柜价格取决于体积、重量和发船日期：请通过 WhatsApp 询价。',
   },
   {
     question: '如何从马里或乌干达在中国采购？',
@@ -201,7 +201,7 @@ const faqsAr = [
   },
   {
     question: 'كم تكلف حاوية من الصين إلى مالي؟',
-    answer: 'في الشحن المجمّع، يُحتسب الشحن البحري بالـCBM وفق أسعارنا المنشورة (صفحة الأسعار)، بحد أدنى 0.1 CBM. أما الحاوية الكاملة فيتوقف سعرها على الحجم والوزن وتاريخ الشحن: اطلب عرض سعر عبر واتساب.',
+    answer: 'في الشحن المجمّع، يُحتسب الشحن البحري بالـCBM وفق أسعارنا المنشورة (صفحة الأسعار)، بحد أدنى 0.1 CBM: كل 200 كغ = 1 CBM، ويُقرَّب الحجم إلى أعلى 0.05 CBM (يُحتسب 0.12 CBM على أنه 0.15 CBM). أما الحاوية الكاملة فيتوقف سعرها على الحجم والوزن وتاريخ الشحن: اطلب عرض سعر عبر واتساب.',
   },
   {
     question: 'كيف أشتري من الصين من مالي أو أوغندا؟',
@@ -280,7 +280,7 @@ const faqsEn = [
   },
   {
     question: 'How much does a container from China to Mali cost?',
-    answer: 'In groupage, sea freight is billed per CBM at our published rates (Pricing page), with a 0.1 CBM minimum. For a full container, the price depends on volume, weight and departure date: ask for a quote on WhatsApp.',
+    answer: 'In groupage, sea freight is billed per CBM at our published rates (Pricing page), with a 0.1 CBM minimum: 1 CBM = 200 kg, and volume is rounded up to the next 0.05 CBM (0.12 CBM is billed 0.15 CBM). For a full container, the price depends on volume, weight and departure date: ask for a quote on WhatsApp.',
   },
   {
     question: 'How do I buy from China from Mali, Uganda or elsewhere in Africa?',

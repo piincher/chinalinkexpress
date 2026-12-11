@@ -479,6 +479,7 @@ export function TermsContentZh({ locale }: { locale: string }) {
                         '最低计费体积：0.1 CBM（覆盖 20 kg 以内）',
                         '如果密度 > 200 kg/m³：按重量计费，200 kg = 1 CBM',
                         '计费 CBM = 以下最大值：0.1 CBM、实际体积、重量(kg) ÷ 200',
+                        '计费 CBM 向上取整至 0.05：0.12 或 0.13 CBM 按 0.15 CBM 计费',
                         '现行每 CBM 价格以价格页面公布为准；示例使用 310 000 FCFA',
                      ]}
                   />
@@ -489,10 +490,10 @@ export function TermsContentZh({ locale }: { locale: string }) {
                         '家具：长=1.2m × 宽=0.8m × 高=1.0m，重量 = 80kg',
                         'CBM = 1.2 × 0.8 × 1.0 = 0.96 CBM',
                         '密度 = 80 ÷ 0.96 = 83 kg/m³（< 200，不调整）',
-                        '最终 CBM = 0.96（不进位）',
-                        '参考价格：0.96 CBM × 310 000 FCFA = 297 600 FCFA',
+                        '最终 CBM = 1.00（0.96 向上取整至 0.05）',
+                        '参考价格：1.00 CBM × 310 000 FCFA = 310 000 FCFA',
                      ]}
-                     result="海运总计：297 600 FCFA"
+                     result="海运总计：310 000 FCFA"
                   />
 
                   <CalculationExample
@@ -621,7 +622,7 @@ export function TermsContentZh({ locale }: { locale: string }) {
 
                <SubSection title="4.2 最低体积：0.1 CBM">
                   <p className="text-[var(--text-secondary)] mb-3">
-                     您按我们仓库记录的准确体积付款，不进位，{" "}
+                     您按我们仓库记录的体积付款，向上取整至 0.05 CBM（0.12 或 0.13 CBM 按 0.15 CBM 计费），{" "}
                      <strong>最低计费 0.1 CBM</strong>，可覆盖 20 kg 以内的包裹。超过 20 kg 按重量计费：每 200 kg 计 1 CBM。
                   </p>
                   <CalculationExample
