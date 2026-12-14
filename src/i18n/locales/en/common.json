@@ -1625,7 +1625,7 @@
         "account": {
           "title": "Sign in with your phone number",
           "text": "Enter the number registered with ChinaLink. A six-digit code arrives on your WhatsApp: it replaces a password.",
-          "do": "Not a client yet? Tap “Explorer sans compte” to look around the app."
+          "do": "Not a client yet? Tap “Pas encore client ? Voir l’application” to look around the app."
         },
         "address": {
           "title": "Your address in China",
@@ -1669,7 +1669,7 @@
         },
         "container": {
           "title": "Container tracking",
-          "text": "The ship’s position on the map, reported by the shipping line, the share of the journey completed and the estimated arrival date.",
+          "text": "The ship’s position on the map, reported by the shipping line, the estimated arrival date and every stop on the route.",
           "do": "Tap “Agrandir” to follow the ship full screen."
         },
         "orders": {

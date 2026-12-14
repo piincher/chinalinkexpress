@@ -1625,7 +1625,7 @@
         "account": {
           "title": "用手机号登录",
           "text": "输入在 ChinaLink 登记的手机号。六位验证码会发送到您的 WhatsApp，无需密码。",
-          "do": "还不是客户？点击“Explorer sans compte”先了解 App。"
+          "do": "还不是客户？点击“Pas encore client ? Voir l’application”先了解 App。"
         },
         "address": {
           "title": "您的中国收货地址",
@@ -1669,7 +1669,7 @@
         },
         "container": {
           "title": "集装箱跟踪",
-          "text": "船公司提供的船舶地图位置、已完成的航程比例和预计到达日期。",
+          "text": "船公司提供的船舶地图位置、预计到达日期和途经的每一站。",
           "do": "点击“Agrandir”全屏跟踪船舶。"
         },
         "orders": {

@@ -52,6 +52,7 @@ import { SectionHead } from '@/components/site/SectionHead';
 import { Reveal, RevealGroup } from '@/components/motion';
 import { useFlowLine } from '@/components/motion/useFlowLine';
 import { SECTION_IDS } from '../constants';
+import { colisScreen } from './appScreens';
 
 interface ServiceItem {
   key: string;
@@ -100,7 +101,7 @@ const SERVICE_PHOTOS: Record<string, string> = {
   payment: '/media/stock/qr-payment.webp',
   reception: '/media/proof/generator.webp',
   consolidation: '/media/steps/consolidation.webp',
-  registration: '/media/app/colis.webp',
+  registration: colisScreen.src,
   airFreight: '/media/stock/air-cargo.webp',
   seaFreight: '/media/container-loaded.webp',
   // Bamako warehouse unloading (owner 2026-11-23).

@@ -44,6 +44,7 @@ import {
   type PublicReviewStats,
 } from '@/lib/publicReviewsApi';
 import { SECTION_IDS } from '../constants';
+import { colisScreen } from './appScreens';
 
 interface TestimonialsSectionProps {
   /** Real app reviews, newest first. Empty when the API is unreachable. */
@@ -156,7 +157,7 @@ export function TestimonialsSection({
             <ArrowRight size={18} aria-hidden />
           </span>
           <div className="app-promo-phone" aria-hidden>
-            <Image src="/media/app/colis.webp" alt="" fill sizes="(max-width: 760px) 40vw, 14rem" />
+            <Image src={colisScreen} alt="" fill sizes="(max-width: 760px) 40vw, 14rem" />
           </div>
         </Link>
       </Shell>

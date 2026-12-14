@@ -12,12 +12,13 @@ import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { AppStoreButtons } from '@/components/shared/AppStoreButtons';
 import { Reveal } from '@/components/motion';
+import { adresseScreen, colisScreen, conteneurScreen, statutScreen } from './appScreens';
 
 const FEATURES = [
-  { key: 'photos', src: '/media/app/colis.webp' },
-  { key: 'steps', src: '/media/app/statut.webp' },
-  { key: 'eta', src: '/media/app/conteneur.webp' },
-  { key: 'address', src: '/media/app/adresse.webp' },
+  { key: 'photos', src: colisScreen },
+  { key: 'steps', src: statutScreen },
+  { key: 'eta', src: conteneurScreen },
+  { key: 'address', src: adresseScreen },
 ] as const;
 
 export function AppShowcase({ headingLevel = 'h2' }: { headingLevel?: 'h1' | 'h2' }) {

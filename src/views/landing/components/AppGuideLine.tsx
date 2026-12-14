@@ -11,28 +11,29 @@ import { ArrowRight } from 'lucide-react';
 import { Band, SectionHead, Shell } from '@/components/site';
 import { BUSINESS_INFO, generateHowToSchema } from '@/config/seo-advanced';
 import { AppGuideFlow } from './AppGuideFlow';
+import { GUIDE_SCREENS } from './appScreens';
 import type { Locale } from '@/i18n/config';
 
-// `h`: image height at 640px wide (tall captures scroll inside the phone; default one screen).
 // `hint`: centre of the button the step names, as fractions of the image (tap ripple).
 // `paper`: the supplier sheet is an A4-like document, not a phone screen.
-type GuideStep = { key: string; src: string; h?: number; hint?: { x: number; y: number }; paper?: true };
+type GuideStep = { key: string; src: keyof typeof GUIDE_SCREENS; hint?: { x: number; y: number }; paper?: true };
 const GUIDE_STEPS: GuideStep[] = [
-  { key: 'account', src: 'compte', hint: { x: 0.66, y: 0.503 } },
-  { key: 'address', src: 'adresse-envoi', h: 2957, hint: { x: 0.5372, y: 0.5011 } },
-  { key: 'sheet', src: 'fiche', h: 905, paper: true },
+  { key: 'account', src: 'compte', hint: { x: 0.5, y: 0.8673 } },
+  { key: 'address', src: 'adresse-envoi', hint: { x: 0.5372, y: 0.5011 } },
+  { key: 'sheet', src: 'fiche', paper: true },
   { key: 'home', src: 'accueil', hint: { x: 0.4743, y: 0.295 } },
   { key: 'goods', src: 'marchandises', hint: { x: 0.303, y: 0.171 } },
   { key: 'detail', src: 'detail', hint: { x: 0.5, y: 0.853 } },
   { key: 'warehouse3d', src: 'entrepot-3d', hint: { x: 0.5, y: 0.45 } },
-  { key: 'custody', src: 'chaine', h: 4267, hint: { x: 0.3391, y: 0.7715 } },
+  { key: 'custody', src: 'chaine', hint: { x: 0.3391, y: 0.7715 } },
   { key: 'shipments', src: 'expeditions', hint: { x: 0.5, y: 0.5699 } },
-  { key: 'container', src: 'carte', hint: { x: 0.755, y: 0.455 } },
+  { key: 'container', src: 'carte', hint: { x: 0.7746, y: 0.5273 } },
   { key: 'orders', src: 'commandes', hint: { x: 0.3556, y: 0.3164 } },
-  { key: 'points', src: 'points', h: 2250, hint: { x: 0.1658, y: 0.3654 } },
+  { key: 'points', src: 'points', hint: { x: 0.1658, y: 0.3654 } },
   { key: 'notifications', src: 'notifications', hint: { x: 0.29, y: 0.108 } },
 ];
 
+// Public path, for the HowTo schema only: robots.txt blocks /_next/.
 const imgPath = (src: string) => `/media/app/guide/${src}.webp`;
 
 export async function AppGuideLine({ locale }: { locale: Locale }) {
@@ -78,10 +79,8 @@ export async function AppGuideLine({ locale }: { locale: Locale }) {
                   data-hint-y={step.hint?.y}
                 >
                   <Image
-                    src={imgPath(step.src)}
+                    src={GUIDE_SCREENS[step.src]}
                     alt={title}
-                    width={640}
-                    height={step.h ?? 1385}
                     sizes="(max-width: 47.5rem) 60vw, 16rem"
                   />
                   {step.hint && <span className="app-guide-tap" aria-hidden />}

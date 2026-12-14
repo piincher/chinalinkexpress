@@ -1597,7 +1597,7 @@
         "account": {
           "title": "Connectez-vous avec votre numéro",
           "text": "Entrez le numéro enregistré chez ChinaLink. Un code à six chiffres arrive sur votre WhatsApp : il remplace le mot de passe.",
-          "do": "Pas encore client ? Touchez « Explorer sans compte » pour découvrir l’application."
+          "do": "Touchez « Pas encore client ? Voir l’application » pour la découvrir sans compte."
         },
         "address": {
           "title": "Votre adresse en Chine",
@@ -1641,7 +1641,7 @@
         },
         "container": {
           "title": "Le suivi du conteneur",
-          "text": "La position du navire sur la carte, transmise par la compagnie maritime, le pourcentage du parcours réalisé et la date d’arrivée estimée.",
+          "text": "La position du navire sur la carte, transmise par la compagnie maritime, la date d’arrivée estimée et chaque étape du parcours.",
           "do": "Touchez « Agrandir » pour suivre le navire en plein écran."
         },
         "orders": {
