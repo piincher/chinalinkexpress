@@ -1,0 +1,56 @@
+.hero { background: oklch(25.5% 0.083 264); color: oklch(100% 0 0); padding: clamp(7rem, 14vw, 10rem) 0 clamp(3rem, 6vw, 5rem); overflow: hidden; }
+.heroTitle { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 5vw, 3.75rem); line-height: 1; letter-spacing: -0.03em; }
+/* The year is cut out of a photo of one of our loaded containers. */
+.year { display: block; margin-left: -0.04em; font-size: clamp(8.25rem, 35vw, 32rem); font-weight: 800; line-height: 0.9; letter-spacing: -0.07em; background: var(--photo) 50% 92% / cover; background-clip: text; -webkit-background-clip: text; color: transparent; filter: brightness(1.12); }
+.heroLine { margin: var(--space-lg) 0 0; font-size: var(--text-lg); max-width: 26ch; line-height: 1.35; }
+
+.numbers { background: oklch(88% 0.15 95); color: oklch(20% 0.02 264); padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.figures { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl); }
+.figures > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.figures dd { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(3.25rem, 6.8vw, 6.25rem); line-height: 1; letter-spacing: -0.05em; white-space: nowrap; }
+.figures dt { margin-top: var(--space-sm); font-size: var(--text-lg); font-weight: 600; line-height: 1.25; }
+.strip { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-sm); }
+.strip img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-card); }
+.asOf { margin: var(--space-md) 0 0; font-size: var(--text-sm); }
+
+.built { background: var(--color-paper); color: var(--color-ink); padding: var(--band-y) 0; }
+.h2 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 4.5vw, 3.5rem); line-height: 1.05; letter-spacing: -0.03em; max-width: 16ch; text-wrap: balance; }
+.cards { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-lg); }
+.map, .photo { grid-column: span 3; }
+.phone { grid-column: span 2; }
+.card { height: 100%; display: flex; flex-direction: column; border-radius: var(--radius-card); overflow: hidden; background: var(--color-paper-2); border: 1px solid var(--color-rule); }
+.map .card { background: oklch(25.5% 0.083 264); color: oklch(100% 0 0); border-color: transparent; }
+.copy { padding: var(--space-lg) var(--space-lg) var(--space-md); }
+.copy h3 { margin: 0; font-family: var(--font-display); font-size: var(--text-lg); line-height: 1.2; }
+.copy p { margin: var(--space-2xs) 0 0; font-size: var(--text-base); line-height: 1.45; color: var(--color-ink-2); }
+.map .copy p { color: oklch(86% 0.03 264); }
+.media { flex: 1; overflow: hidden; }
+.media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.map .media { height: 24rem; flex: none; background: oklch(96.5% 0 0); }
+.map .media img { object-position: 50% 68%; max-width: 24rem; margin-inline: auto; }
+.photo .media { height: 24rem; flex: none; }
+.phone .media { height: 22rem; flex: none; margin-top: auto; padding: var(--space-xs) 14% 0; }
+.phone .media img { height: auto; border: 5px solid oklch(20% 0.02 264); border-bottom: 0; border-radius: 1.5rem 1.5rem 0 0; }
+
+.next { background: var(--color-paper-2); color: var(--color-ink); padding: var(--band-y) 0; }
+.plans { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--space-2xl); }
+/* Dashed = still ahead, like the route line on the tracking map. */
+.plans li { border-top: 3px dashed var(--color-accent); padding-top: var(--space-lg); }
+.plans h3 { margin: 0; font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.15; letter-spacing: -0.02em; }
+.plans p { margin: var(--space-xs) 0 0; color: var(--color-ink-2); font-size: var(--text-md); line-height: 1.5; max-width: 40ch; }
+
+.end { background: oklch(25.5% 0.083 264); color: oklch(100% 0 0); padding: var(--band-y) 0; }
+.end h2 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(2.5rem, 7vw, 5.5rem); line-height: 1; letter-spacing: -0.04em; }
+.end p { margin: var(--space-md) 0 var(--space-xl); font-size: var(--text-lg); color: oklch(86% 0.03 264); }
+.stores { max-width: 26rem; }
+
+@media (max-width: 47.5rem) {
+  .figures { grid-template-columns: minmax(0, 1fr); }
+  .figures dd { font-size: 4.5rem; }
+  .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards, .plans { grid-template-columns: minmax(0, 1fr); }
+  .map, .photo, .phone { grid-column: auto; }
+  .map .media { height: 20rem; }
+  .photo .media { height: 15rem; }
+  .phone .media { height: 20rem; }
+}
