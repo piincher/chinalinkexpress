@@ -151,6 +151,27 @@ export function PriceTable() {
                 })}
               </div>
 
+              {/* ChinaLink Express: own lane via Shanghai, per kilo; phones keep their price. */}
+              <div className="mt-4 flex items-center justify-between p-4 rounded-xl border-2 border-violet-200 dark:border-violet-800 bg-violet-50 dark:bg-violet-900/20">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-lg flex items-center justify-center bg-violet-100 dark:bg-violet-900/50">
+                    <span className="text-lg" aria-hidden="true">⚡</span>
+                  </div>
+                  <div>
+                    <div className="font-semibold text-violet-900 dark:text-violet-100">{t('express.name')}</div>
+                    <div className="text-xs text-violet-700 dark:text-violet-300">{t('express.description')}</div>
+                    <div className="flex items-center gap-2 text-xs text-violet-700 dark:text-violet-400">
+                      <Clock className="w-3 h-3" />
+                      {formatDuration('5-7 jours')}
+                    </div>
+                  </div>
+                </div>
+                <div className="text-right">
+                  <div className="text-xl font-bold text-violet-600 dark:text-violet-400">{formatPriceFCFA(pricing.air.express)}</div>
+                  <div className="text-xs text-violet-600 dark:text-violet-500">/{t('categories.standard.unit')}</div>
+                </div>
+              </div>
+
               {/* Smart Choice Note for Standard */}
               {standardRate && (
                 <motion.div

@@ -724,6 +724,10 @@
         "unit": "m³"
       }
     },
+    "express": {
+      "name": "Express ChinaLink",
+      "description": "Via Shanghai · normal et sensible · téléphones au prix pièce"
+    },
     "smartChoice": {
       "badge": "Le Choix Malin",
       "description": "Pour les importateurs qui planifient. Même qualité, meilleur prix."

@@ -29,8 +29,11 @@ export interface SeaPricing {
 
 export interface LivePricing {
   sea: SeaPricing;
-  /** Per kg (standard, electronics) and per piece (phones). Express is not set from the app. */
-  air: { standard: number; electronics: number; phones: number };
+  /**
+   * Per kg (standard, electronics) and per piece (phones). `express` is the
+   * ChinaLink Express per-kilo rate; express phones keep the `phones` price.
+   */
+  air: { standard: number; electronics: number; phones: number; express: number };
   live: boolean;
 }
 
@@ -42,7 +45,12 @@ export const FALLBACK_PRICING: LivePricing = {
     kgPerCbm: DENSITY_THRESHOLDS.kgPerCBM,
     minCbm: DENSITY_THRESHOLDS.minCBM,
   },
-  air: { standard: airRate('standard'), electronics: airRate('electronics'), phones: airRate('phones') },
+  air: {
+    standard: airRate('standard'),
+    electronics: airRate('electronics'),
+    phones: airRate('phones'),
+    express: DELIVERY_TIERS.find((t) => t.id === 'air_express')!.rateFCFA,
+  },
   live: false,
 };
 
@@ -54,6 +62,7 @@ export function parseBackendPricing(data: unknown): LivePricing | null {
   const d = data as {
     sea?: Partial<SeaPricing>;
     air?: { code?: string; rate?: unknown }[];
+    express?: { KG?: unknown };
   } | null;
   const rate = (code: string) => positive(d?.air?.find((row) => row?.code === code)?.rate);
   const sea = {
@@ -63,7 +72,9 @@ export function parseBackendPricing(data: unknown): LivePricing | null {
   };
   const air = { standard: rate('NORMAL'), electronics: rate('SENSITIVE'), phones: rate('PHONE') };
   if (Object.values(sea).some((v) => v === null) || Object.values(air).some((v) => v === null)) return null;
-  return { sea: sea as SeaPricing, air: air as LivePricing['air'], live: true };
+  // Optional: a backend from before express still prices everything else live.
+  const express = positive(d?.express?.KG) ?? FALLBACK_PRICING.air.express;
+  return { sea: sea as SeaPricing, air: { ...(air as Omit<LivePricing['air'], 'express'>), express }, live: true };
 }
 
 /** Server side only (route handler): one uncached read of the backend. */
@@ -105,7 +116,14 @@ export const liveItemCategories = (p: LivePricing): ItemCategoryInfo[] =>
 export const liveDeliveryTiers = (p: LivePricing): DeliveryTier[] =>
   DELIVERY_TIERS.map((t) => ({
     ...t,
-    rateFCFA: t.id === 'sea_economy' ? p.sea.ratePerCbm : t.id === 'air_standard' ? p.air.standard : t.rateFCFA,
+    rateFCFA:
+      t.id === 'sea_economy'
+        ? p.sea.ratePerCbm
+        : t.id === 'air_standard'
+          ? p.air.standard
+          : t.id === 'air_express'
+            ? p.air.express
+            : t.rateFCFA,
   }));
 
 /** Weight the minimum volume covers: 0,1 CBM × 200 kg = 20 kg. */

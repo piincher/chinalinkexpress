@@ -29,6 +29,25 @@ export interface DeliveryTier {
 
 export const DELIVERY_TIERS: DeliveryTier[] = [
   {
+    // ChinaLink Express (2026-12-19): Guangzhou → Shanghai → Addis-Abeba → Bamako.
+    // Per kilo for normal and sensitive goods; phones keep their per-piece price.
+    id: 'air_express',
+    name: 'ChinaLink Express',
+    nameFr: 'Express ChinaLink',
+    nameZh: 'ChinaLink 特快',
+    nameAr: 'إكسبريس ChinaLink',
+    minDays: 5,
+    maxDays: 7,
+    rateFCFA: 13000,
+    unit: 'kg',
+    positioning: 'Fastest: 5 to 7 days via Shanghai',
+    positioningFr: 'Le plus rapide : 5 à 7 jours via Shanghai',
+    positioningZh: '最快：经上海 5-7 天',
+    positioningAr: 'الأسرع: من 5 إلى 7 أيام عبر شنغهاي',
+    color: 'from-violet-500 to-violet-600',
+    icon: '⚡',
+  },
+  {
     id: 'air_standard',
     name: 'Air Standard',
     nameFr: 'Air Standard',

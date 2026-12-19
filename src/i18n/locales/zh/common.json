@@ -832,6 +832,10 @@
         "description": "气溶胶空运禁止。"
       }
     },
+    "express": {
+      "name": "ChinaLink 特快",
+      "description": "经上海 · 普货和敏感货 · 手机仍按件计价"
+    },
     "smartChoice": {
       "badge": "Smart Choice",
       "description": "适合提前规划的进口商。同样的质量，更好的价格。"

@@ -110,6 +110,28 @@ export function DeadlineCalculator() {
       // ignore
     }
 
+    // ChinaLink Express: same calculation, express per-kilo rate; phones keep their price.
+    try {
+      const expressRates = airRates.map((r) => (r.unit === 'kg' ? { ...r, rateFCFA: pricing.air.express } : r));
+      const expressResult = calculateAirFreight({
+        weight: weightNum,
+        length: lengthNum || undefined,
+        width: widthNum || undefined,
+        height: heightNum || undefined,
+        category: deadlineState.category,
+      }, expressRates);
+      const tier = tiers.find((t) => t.id === 'air_express')!;
+      results.push({
+        tier,
+        meetsDeadline: deadlineDays >= tier.minDays,
+        price: expressResult.totalPrice,
+        priceLabel: formatPriceFCFA(expressResult.totalPrice),
+        isRecommended: false,
+      });
+    } catch {
+      // ignore
+    }
+
     // Sea Economy (only if dimensions provided)
     if (lengthNum > 0 && widthNum > 0 && heightNum > 0) {
       try {

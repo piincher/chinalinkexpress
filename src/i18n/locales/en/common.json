@@ -596,6 +596,10 @@
         "unit": "m³"
       }
     },
+    "express": {
+      "name": "ChinaLink Express",
+      "description": "Via Shanghai · standard and sensitive goods · phones keep the per-piece price"
+    },
     "smartChoice": {
       "badge": "The Smart Choice",
       "description": "For importers who plan ahead. Same quality, better price."
